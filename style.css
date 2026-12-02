@@ -1,0 +1,6 @@
+body{margin:0;background:#F7F4EE;color:#111;font:18px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:32px}
+header img{width:64px;height:64px;border-radius:50%}
+h1{margin:0;font-size:32px}a{color:#c24e00}
+.links a{margin-right:16px}footer{margin-top:48px;font-size:14px;color:#555}
